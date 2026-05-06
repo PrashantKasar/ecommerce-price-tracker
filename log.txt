@@ -1,0 +1,444 @@
+Starting scraping...
+Scraped 20 products
+Data cleaned
+Data stored in database
+Starting scraping...
+Scraped 20 products
+Data cleaned
+Traceback (most recent call last):
+  File "/mnt/d/ecommerce-price-tracker/main.py", line 21, in <module>
+    run_pipeline()
+  File "/mnt/d/ecommerce-price-tracker/main.py", line 15, in run_pipeline
+    check_price_drop(clean_df)
+  File "/mnt/d/ecommerce-price-tracker/processing/alerts.py", line 15, in check_price_drop
+    message = f"Price dropped: {row['name']} - ₹{row['price']}"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 864, in sendmail
+    msg = _fix_eols(msg).encode('ascii')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'ascii' codec can't encode character '\u20b9' in position 105: ordinal not in range(128)
+Starting scraping...
+Scraped 20 products
+Data cleaned
+Data stored in database
+Starting scraping...
+Scraped 20 products
+Data cleaned
+Data stored in database
+Starting scraping...
+Traceback (most recent call last):
+  File "/mnt/d/ecommerce-price-tracker/main.py", line 21, in <module>
+    run_pipeline()
+  File "/mnt/d/ecommerce-price-tracker/main.py", line 9, in run_pipeline
+    raw_data = scrape_products()
+               ^^^^^^^^^^^^^^^^^
+  File "/mnt/d/ecommerce-price-tracker/scraper/scraper.py", line 41, in scrape_products
+    driver = webdriver.Chrome(ChromeDriverManager().install())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/ecommerce-price-tracker/venv/lib/python3.12/site-packages/selenium/webdriver/chrome/webdriver.py", line 45, in __init__
+    super().__init__(
+  File "/mnt/d/ecommerce-price-tracker/venv/lib/python3.12/site-packages/selenium/webdriver/chromium/webdriver.py", line 50, in __init__
+    if finder.get_browser_path():
+       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/ecommerce-price-tracker/venv/lib/python3.12/site-packages/selenium/webdriver/common/driver_finder.py", line 47, in get_browser_path
+    return self._binary_paths()["browser_path"]
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/ecommerce-price-tracker/venv/lib/python3.12/site-packages/selenium/webdriver/common/driver_finder.py", line 56, in _binary_paths
+    browser = self._options.capabilities["browserName"]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'capabilities'
+Starting scraping...
+Traceback (most recent call last):
+  File "/mnt/d/ecommerce-price-tracker/main.py", line 21, in <module>
+    run_pipeline()
+  File "/mnt/d/ecommerce-price-tracker/main.py", line 9, in run_pipeline
+    raw_data = scrape_products()
+               ^^^^^^^^^^^^^^^^^
+  File "/mnt/d/ecommerce-price-tracker/scraper/scraper.py", line 41, in scrape_products
+    driver = webdriver.Chrome(ChromeDriverManager().install())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/ecommerce-price-tracker/venv/lib/python3.12/site-packages/selenium/webdriver/chrome/webdriver.py", line 45, in __init__
+    super().__init__(
+  File "/mnt/d/ecommerce-price-tracker/venv/lib/python3.12/site-packages/selenium/webdriver/chromium/webdriver.py", line 50, in __init__
+    if finder.get_browser_path():
+       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/ecommerce-price-tracker/venv/lib/python3.12/site-packages/selenium/webdriver/common/driver_finder.py", line 47, in get_browser_path
+    return self._binary_paths()["browser_path"]
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/ecommerce-price-tracker/venv/lib/python3.12/site-packages/selenium/webdriver/common/driver_finder.py", line 56, in _binary_paths
+    browser = self._options.capabilities["browserName"]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'capabilities'
+Starting scraping...
+Traceback (most recent call last):
+  File "/mnt/d/ecommerce-price-tracker/main.py", line 27, in <module>
+    run_pipeline()
+  File "/mnt/d/ecommerce-price-tracker/main.py", line 10, in run_pipeline
+    raw_data = scrape_products()
+               ^^^^^^^^^^^^^^^^^
+  File "/mnt/d/ecommerce-price-tracker/scraper/scraper.py", line 41, in scrape_products
+    driver = webdriver.Chrome(ChromeDriverManager().install())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/ecommerce-price-tracker/venv/lib/python3.12/site-packages/selenium/webdriver/chrome/webdriver.py", line 45, in __init__
+    super().__init__(
+  File "/mnt/d/ecommerce-price-tracker/venv/lib/python3.12/site-packages/selenium/webdriver/chromium/webdriver.py", line 50, in __init__
+    if finder.get_browser_path():
+       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/ecommerce-price-tracker/venv/lib/python3.12/site-packages/selenium/webdriver/common/driver_finder.py", line 47, in get_browser_path
+    return self._binary_paths()["browser_path"]
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/ecommerce-price-tracker/venv/lib/python3.12/site-packages/selenium/webdriver/common/driver_finder.py", line 56, in _binary_paths
+    browser = self._options.capabilities["browserName"]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'capabilities'
+Starting scraping...
+Scraped 20 products
+Data cleaned
+Data stored in database
+Starting scraping...
+Scraped 20 products
+Data cleaned
+Data stored in database
+Starting scraping...
+Scraped 20 products
+Data cleaned
+Traceback (most recent call last):
+  File "/mnt/d/ecommerce-price-tracker/main.py", line 27, in <module>
+    run_pipeline()
+  File "/mnt/d/ecommerce-price-tracker/main.py", line 16, in run_pipeline
+    check_price_drop(clean_df)
+  File "/mnt/d/ecommerce-price-tracker/processing/alerts.py", line 59, in check_price_drop
+    server.login(sender, password)
+  File "/usr/lib/python3.12/smtplib.py", line 750, in login
+    raise last_exception
+  File "/usr/lib/python3.12/smtplib.py", line 739, in login
+    (code, resp) = self.auth(
+                   ^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 662, in auth
+    raise SMTPAuthenticationError(code, resp)
+smtplib.SMTPAuthenticationError: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-35e41336a20sm3052882a91.14 - gsmtp')
+Traceback (most recent call last):
+  File "/mnt/d/ecommerce-price-tracker/main.py", line 30, in <module>
+    from scraper.flipkart import scrape_flipkart
+ModuleNotFoundError: No module named 'scraper.flipkart'
+Starting scraping...
+Scraped 20 products
+Data cleaned
+Data stored in database
+Starting scraping...
+Scraped 22 products
+Data cleaned
+Price comparison done
+                                                name  ...                    sources
+0                               A Light in the Attic  ...  [BookToScrape, DummySite]
+1                            It's Only the Himalayas  ...             [BookToScrape]
+2                       Libertarianism for Beginners  ...             [BookToScrape]
+3  Mesaerion: The Best Science Fiction Stories 18...  ...             [BookToScrape]
+4                                               Olio  ...             [BookToScrape]
+
+[5 rows x 4 columns]
+Data stored in database
+Starting scraping...
+Scraped 57 products
+Data cleaned
+Price comparison done
+                                                name  ...                    sources
+0                               A Light in the Attic  ...  [BookToScrape, DummySite]
+1  Arihant Andhra Pradesh EAPCET Chapterwise Solu...  ...                   [Amazon]
+2                                     Chanakya Neeti  ...                   [Amazon]
+3  Courage To Be Disliked, The: How to free yours...  ...                   [Amazon]
+4  Days at the Morisaki Bookshop: The perfect boo...  ...           [Amazon, Amazon]
+
+[5 rows x 4 columns]
+Data stored in database
+Starting scraping...
+Scraped 57 products
+Data cleaned
+Price comparison done
+                                                name  ...                    sources
+0                               A Light in the Attic  ...  [BookToScrape, DummySite]
+1  Best of George Orwell Boxed Set (Animal Farm &...  ...                   [Amazon]
+2  Calm Mandalas : Coloring Book for Adults: Stre...  ...                   [Amazon]
+3  Courage To Be Disliked, The: How to free yours...  ...                   [Amazon]
+4  Days at the Morisaki Bookshop: The perfect boo...  ...                   [Amazon]
+
+[5 rows x 4 columns]
+Alert sent successfully!
+Data stored in database
+Starting scraping...
+Scraped 57 products
+Data cleaned
+Price comparison done
+                                                name  ...                    sources
+0                               A Light in the Attic  ...  [BookToScrape, DummySite]
+1                                       Closing Soon  ...                   [Amazon]
+2  Courage To Be Disliked, The: How to free yours...  ...                   [Amazon]
+3       Don't Believe Everything You Think (English)  ...                   [Amazon]
+4                                     Etched Into Me  ...                   [Amazon]
+
+[5 rows x 4 columns]
+Alert sent successfully!
+Data stored in database
+Starting scraping...
+Scraped 57 products
+Data cleaned
+Price comparison done
+                                                name  ...                    sources
+0                               A Light in the Attic  ...  [BookToScrape, DummySite]
+1                                       Closing Soon  ...                   [Amazon]
+2  Courage To Be Disliked, The: How to free yours...  ...                   [Amazon]
+3       Don't Believe Everything You Think (English)  ...                   [Amazon]
+4                                     Etched Into Me  ...                   [Amazon]
+
+[5 rows x 4 columns]
+Alert sent successfully!
+Data stored in database
+Starting scraping...
+Flipkart failed Message: unknown error: DevToolsActivePort file doesn't exist
+Stacktrace:
+#0 0x5e85678664e3 <unknown>
+#1 0x5e8567595c76 <unknown>
+#2 0x5e85675c2019 <unknown>
+#3 0x5e85675be2fa <unknown>
+#4 0x5e85675bb029 <unknown>
+#5 0x5e85675f9ccc <unknown>
+#6 0x5e85675f947f <unknown>
+#7 0x5e85675f0de3 <unknown>
+#8 0x5e85675c62dd <unknown>
+#9 0x5e85675c734e <unknown>
+#10 0x5e85678263e4 <unknown>
+#11 0x5e856782a3d7 <unknown>
+#12 0x5e8567834b20 <unknown>
+#13 0x5e856782b023 <unknown>
+#14 0x5e85677f91aa <unknown>
+#15 0x5e856784f6b8 <unknown>
+#16 0x5e856784f847 <unknown>
+#17 0x5e856785f243 <unknown>
+#18 0x7a2238a9caa4 <unknown>
+#19 0x7a2238b29c6c <unknown>
+
+Scraped 57 products
+Data cleaned
+Price comparison done
+                                                name  ...                    sources
+0                               a light in the attic  ...  [Booktoscrape, Dummysite]
+1  best of george orwell boxed set animal farm  1...  ...                   [Amazon]
+2  courage to be disliked the how to free yoursel...  ...                   [Amazon]
+3          dont believe everything you think english  ...                   [Amazon]
+4  ghosts of the silent hills stories based on tr...  ...                   [Amazon]
+
+[5 rows x 4 columns]
+Alert sent successfully!
+Data stored in database
+Starting scraping...
+Flipkart failed Message: unknown error: DevToolsActivePort file doesn't exist
+Stacktrace:
+#0 0x64b10641c4e3 <unknown>
+#1 0x64b10614bc76 <unknown>
+#2 0x64b106178019 <unknown>
+#3 0x64b1061742fa <unknown>
+#4 0x64b106171029 <unknown>
+#5 0x64b1061afccc <unknown>
+#6 0x64b1061af47f <unknown>
+#7 0x64b1061a6de3 <unknown>
+#8 0x64b10617c2dd <unknown>
+#9 0x64b10617d34e <unknown>
+#10 0x64b1063dc3e4 <unknown>
+#11 0x64b1063e03d7 <unknown>
+#12 0x64b1063eab20 <unknown>
+#13 0x64b1063e1023 <unknown>
+#14 0x64b1063af1aa <unknown>
+#15 0x64b1064056b8 <unknown>
+#16 0x64b106405847 <unknown>
+#17 0x64b106415243 <unknown>
+#18 0x7e459629caa4 <unknown>
+#19 0x7e4596329c6c <unknown>
+
+Scraped 57 products
+Data cleaned
+Price comparison done
+                                                name  ...                    sources
+0                               a light in the attic  ...  [Booktoscrape, Dummysite]
+1  bring your own sharkfind and embrace your uniq...  ...                   [Amazon]
+2  chanakya neeti  the political ethics of chanak...  ...                   [Amazon]
+3  courage to be disliked the how to free yoursel...  ...                   [Amazon]
+4  days at the morisaki bookshop the perfect book...  ...                   [Amazon]
+
+[5 rows x 4 columns]
+Alert sent successfully!
+Data stored in database
+Starting scraping...
+Flipkart failed Message: unknown error: DevToolsActivePort file doesn't exist
+Stacktrace:
+#0 0x5d53c75d04e3 <unknown>
+#1 0x5d53c72ffc76 <unknown>
+#2 0x5d53c732c019 <unknown>
+#3 0x5d53c73282fa <unknown>
+#4 0x5d53c7325029 <unknown>
+#5 0x5d53c7363ccc <unknown>
+#6 0x5d53c736347f <unknown>
+#7 0x5d53c735ade3 <unknown>
+#8 0x5d53c73302dd <unknown>
+#9 0x5d53c733134e <unknown>
+#10 0x5d53c75903e4 <unknown>
+#11 0x5d53c75943d7 <unknown>
+#12 0x5d53c759eb20 <unknown>
+#13 0x5d53c7595023 <unknown>
+#14 0x5d53c75631aa <unknown>
+#15 0x5d53c75b96b8 <unknown>
+#16 0x5d53c75b9847 <unknown>
+#17 0x5d53c75c9243 <unknown>
+#18 0x756e0789caa4 <unknown>
+#19 0x756e07929c6c <unknown>
+
+Scraped 57 products
+Data cleaned
+Price comparison done
+                                                name  ...                    sources
+0                               a light in the attic  ...  [Booktoscrape, Dummysite]
+1  chanakya neeti  the political ethics of chanak...  ...                   [Amazon]
+2  courage to be disliked the how to free yoursel...  ...                   [Amazon]
+3  days at the morisaki bookshop the perfect book...  ...                   [Amazon]
+4          dont believe everything you think english  ...                   [Amazon]
+
+[5 rows x 4 columns]
+Alert sent successfully!
+Data stored in database
+Starting scraping...
+Flipkart status: 200
+Flipkart items Found: 0
+Scraped 57 products
+Data cleaned
+Price comparison done
+                                                name  ...                     sources
+0                               a light in the attic  ...  [Bookstoscrape, Dummysite]
+1  bring your own sharkfind and embrace your uniq...  ...                    [Amazon]
+2                                     chanakya neeti  ...                    [Amazon]
+3  chanakya neeti  the political ethics of chanak...  ...                    [Amazon]
+4  courage to be disliked the how to free yoursel...  ...                    [Amazon]
+
+[5 rows x 4 columns]
+Alert sent successfully!
+Data stored in database
+Starting scraping...
+Flipkart status: 200
+Flipkart items Found: 0
+Scraped 57 products
+Data cleaned
+Price comparison done
+                                                name  ...                     sources
+0                               a light in the attic  ...  [Bookstoscrape, Dummysite]
+1  chanakya neeti  the political ethics of chanak...  ...                    [Amazon]
+2  courage to be disliked the how to free yoursel...  ...                    [Amazon]
+3  days at the morisaki bookshop the perfect book...  ...                    [Amazon]
+4          dont believe everything you think english  ...                    [Amazon]
+
+[5 rows x 4 columns]
+Alert sent successfully!
+Data stored in database
+Starting scraping...
+Flipkart status: 200
+Flipkart items Found: 0
+Scraped 57 products
+Data cleaned
+Price comparison done
+                                                name  ...                     sources
+0                               a light in the attic  ...  [Bookstoscrape, Dummysite]
+1  chanakya neeti  the political ethics of chanak...  ...                    [Amazon]
+2  courage to be disliked the how to free yoursel...  ...                    [Amazon]
+3  days at the morisaki bookshop the perfect book...  ...                    [Amazon]
+4          dont believe everything you think english  ...                    [Amazon]
+
+[5 rows x 4 columns]
+Alert sent successfully!
+Data stored in database
+Starting scraping...
+Flipkart status: 200
+Flipkart items Found: 0
+Scraped 57 products
+Data cleaned
+Price comparison done
+                                                name  ...                     sources
+0                               a light in the attic  ...  [Bookstoscrape, Dummysite]
+1  chanakya neeti  the political ethics of chanak...  ...                    [Amazon]
+2  courage to be disliked the how to free yoursel...  ...                    [Amazon]
+3  days at the morisaki bookshop the perfect book...  ...                    [Amazon]
+4          dont believe everything you think english  ...                    [Amazon]
+
+[5 rows x 4 columns]
+Alert sent successfully!
+Data stored in database
+Starting scraping...
+Flipkart status: 200
+Flipkart items Found: 0
+Scraped 55 products
+Data cleaned
+Price comparison done
+                                                name  ...          sources
+0                               a light in the attic  ...  [Bookstoscrape]
+1  bring your own sharkfind and embrace your uniq...  ...         [Amazon]
+2  chanakya neeti  the political ethics of chanak...  ...         [Amazon]
+3  courage to be disliked the how to free yoursel...  ...         [Amazon]
+4  days at the morisaki bookshop the perfect book...  ...         [Amazon]
+
+[5 rows x 4 columns]
+Alert sent successfully!
+Data stored in database
+Starting scraping...
+Flipkart status: 200
+Flipkart items Found: 0
+Scraped 42 products
+Data cleaned
+Price comparison done
+                                                name  ...          sources
+0                               a light in the attic  ...  [Bookstoscrape]
+1  courage to be disliked the how to free yoursel...  ...         [Amazon]
+2  days at the morisaki bookshop the perfect book...  ...         [Amazon]
+3          dont believe everything you think english  ...         [Amazon]
+4  ghosts of the silent hills stories based on tr...  ...         [Amazon]
+
+[5 rows x 4 columns]
+Alert sent successfully!
+Data stored in database
+Starting scraping...
+Scraped 55 products
+Data cleaned
+Price comparison done
+                                                name  ...          sources
+0                               a light in the attic  ...  [Bookstoscrape]
+1  chanakya neeti  the political ethics of chanak...  ...         [Amazon]
+2  courage to be disliked the how to free yoursel...  ...         [Amazon]
+3  days at the morisaki bookshop the perfect book...  ...         [Amazon]
+4          dont believe everything you think english  ...         [Amazon]
+
+[5 rows x 4 columns]
+Alert sent successfully!
+Data stored in database
+Starting scraping...
+Scraped 55 products
+Data cleaned
+Price comparison done
+                                                name  ...         sources
+0                               a light in the attic  ...  [Booktoscrape]
+1                  celebrating nature second edition  ...        [Amazon]
+2  chanakya neeti  the political ethics of chanak...  ...        [Amazon]
+3  courage to be disliked the how to free yoursel...  ...        [Amazon]
+4  days at the morisaki bookshop the perfect book...  ...        [Amazon]
+
+[5 rows x 4 columns]
+Alert sent successfully!
+Data stored in database
+Starting scraping...
+Scraped 55 products
+Data cleaned
+Price comparison done
+                                                name  ...         sources
+0  100 worlds greatest love letters collectable e...  ...        [Amazon]
+1                               a light in the attic  ...  [Booktoscrape]
+2  chanakya neeti  the political ethics of chanak...  ...        [Amazon]
+3  combo of cambridge lower secondary science  en...  ...        [Amazon]
+4  courage to be disliked the how to free yoursel...  ...        [Amazon]
+
+[5 rows x 4 columns]
+Alert sent successfully!
+Data stored in database
